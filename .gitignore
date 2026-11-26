@@ -1,0 +1,43 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets and local settings (never commit these)
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# Generated outputs
+benchmark.png
+*.log
+
+# Personal documents (reports, slides, ID-bearing files)
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
